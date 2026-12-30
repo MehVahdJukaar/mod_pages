@@ -137,6 +137,14 @@
       "modrinth": "https://modrinth.com/mod/vista_tv"
     },
     {
+      "id": "vista_aero",
+      "name": "Vista Aero",
+      "description": "Vista addon for Create Aeronautics: video cables, broadcast antennas, camera lenses and a handheld monitor.",
+      "icon": "https://raw.githubusercontent.com/MehVahdJukaar/mod_pages/master/assets/mod_icons/vista-aero.png",
+      "curseforge": "https://www.curseforge.com/minecraft/mc-mods/vista-aero",
+      "modrinth": "https://modrinth.com/mod/vista-aero"
+    },
+    {
       "id": "heraldics",
       "name": "Heraldics",
       "description": "Medieval decoration: banner tabards for players and horses, working portcullises and new masonry blocks.",
